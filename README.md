@@ -31,7 +31,7 @@ The project features a **minimal beige-themed design** and allows users to add a
 
 ---
 
-## ▶️ How to Run the Project
+##  How to Run the Project
 
 1. Download or clone this repository
 2. Open `index.html` in any modern web browser
@@ -46,6 +46,7 @@ The project features a **minimal beige-themed design** and allows users to add a
 - Edit and delete features are not included 
 
 ---
+
 
 
 
