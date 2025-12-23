@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Beige To-Do List</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f1ea; /* soft beige background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .todo-card {
+            background: #ffffff; /* white card */
+            padding: 25px;
+            width: 320px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #7a6f5f; /* warm brownish text */
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #dcd0c0; /* soft beige border */
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #bfae94; /* slightly darker on focus */
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #d9c8b8; /* soft beige button */
+            color: #5a4d3c; /* dark text */
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #cbb79f; /* slightly darker on hover */
+            transform: scale(1.02);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        li {
+            background: #f2ede5; /* light beige for list items */
+            padding: 8px 10px;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            color: #5a4d3c;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="todo-card">
+    <h2>📝 My To-Do List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter a task...">
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script>
+    function addTask() {
+        const input = document.getElementById("taskInput");
+        const task = input.value.trim();
+
+        if (task === "") {
+            alert("Please enter a task!");
+            return;
+        }
+
+        const li = document.createElement("li");
+        li.textContent = task;
+
+        document.getElementById("taskList").appendChild(li);
+        input.value = "";
+    }
+</script>
+
+</body>
+</html>
